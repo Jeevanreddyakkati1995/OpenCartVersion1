@@ -1,0 +1,53 @@
+11:31:45:572 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+11:31:46:929 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+11:33:24:915 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+11:33:26:356 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+11:36:33:911 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+11:36:35:287 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+11:37:51:979 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+11:37:53:736 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+11:41:02:071 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+11:41:03:339 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+18:34:14:512 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+18:34:15:827 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+18:35:07:172 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+18:35:08:578 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+19:28:59:685 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+19:29:01:028 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+10:16:58:342 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:16:59:907 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:16:59:913 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:17:11:034 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:17:11:038 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:17:21:817 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:17:21:819 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:17:32:767 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:17:32:780 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:17:43:319 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:40:06:096 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:40:10:752 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:40:10:758 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:40:21:895 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:40:21:900 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:40:32:431 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:40:32:431 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:40:43:541 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:40:43:541 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:40:54:563 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:45:28:311 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:45:29:956 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:45:29:961 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:45:40:884 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:45:40:901 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:45:51:873 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:45:51:881 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:46:02:533 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+10:46:02:533 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+10:46:15:228 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+11:20:56:571 [main] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+11:20:56:663 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+11:20:57:153 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+11:20:57:155 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+11:20:58:256 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected message
+11:20:58:290 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Execution of TC001_AccountRegistrationTest is completed
+11:21:17:457 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......

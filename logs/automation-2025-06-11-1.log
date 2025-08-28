@@ -1,0 +1,48 @@
+19:49:47:950 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+19:49:49:240 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+19:49:49:242 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+19:49:49:505 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+19:49:49:715 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+20:05:43:798 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+20:05:44:650 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+20:05:45:124 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+20:05:45:128 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+20:05:46:677 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+20:05:46:968 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+20:05:47:322 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+20:05:47:322 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+20:05:48:328 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected message
+20:05:48:346 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Test Execution of TC001_AccountRegistrationTest is completed
+20:05:52:711 [TestNG-tests-3] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+20:05:53:947 [TestNG-tests-3] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+20:05:57:431 [TestNG-tests-1] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+20:05:59:508 [TestNG-tests-2] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+20:06:00:869 [TestNG-tests-3] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:01:264 [TestNG-tests-2] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+20:06:11:541 [TestNG-tests-3] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:11:556 [TestNG-tests-3] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:11:566 [TestNG-tests-3] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:11:575 [TestNG-tests-3] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:15:403 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:27:365 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:27:688 [TestNG-tests-2] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:28:657 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:29:434 [TestNG-tests-2] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:30:292 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:31:006 [TestNG-tests-2] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:31:756 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:32:461 [TestNG-tests-2] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+20:06:33:463 [TestNG-tests-2] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+18:58:56:040 [main] INFO  testCases.TC001_AccountRegistrationTest -  *** Starting TC001_AccountRegistrationTest ***
+18:58:56:237 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account link
+18:58:56:882 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+18:58:56:886 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+18:58:59:105 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected message
+18:58:59:153 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Execution of TC001_AccountRegistrationTest is completed
+18:59:03:310 [main] INFO  testCases.TC002_Logintest - Starting the Loin Test .......
+18:59:05:394 [main] INFO  testCases.TC002_Logintest - ******* Finished Login Test *********
+18:59:11:513 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+18:59:15:006 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+18:59:15:016 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
+18:59:27:097 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC-003_LoginDDT Test *********
+18:59:27:109 [main] INFO  testCases.TC003_LoginDDT - ***** Started TC003 LoginDDT *******
